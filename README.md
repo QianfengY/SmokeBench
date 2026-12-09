@@ -13,6 +13,7 @@
 
 > [[Paper](https://arxiv.org/pdf/2509.12701)]
 
+ **🔥 News:** Check out our latest work 🤖 [**SmokeVLA**](https://arxiv.org/abs/2612.10315), which extends visual restoration under smoke degradation from image-level restoration to embodied intelligence through behavior-aligned visual restoration for Vision-Language-Action (VLA) models.
 
  **👉️ Welcome to visit our website (专注底层视觉领域的信息服务平台) for low-level vision:[https://lowlevelcv.com/](https://lowlevelcv.com/)**
 

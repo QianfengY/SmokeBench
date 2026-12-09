@@ -76,6 +76,10 @@ We provide evaluation code ([Python Code](https://github.com/ncfjd/SmokeBench/bl
   year={2025}
 }
 ```
+### 📄 Dataset Usage
+
+The SmokeBench dataset is publicly available for non-commercial research purposes only. Redistribution of the dataset is not permitted without prior permission from the authors. Representative images may be used in academic publications with appropriate attribution. If you use SmokeBench in your research, please cite our paper.
+
 
 ---
 

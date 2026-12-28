@@ -70,10 +70,11 @@ We provide evaluation code ([Python Code](https://github.com/ncfjd/SmokeBench/bl
 
 ### ❣ Citation
 ```
-@article{jin2025smokebench,
-  title={SmokeBench: A Real-World Dataset for Surveillance Image Desmoking in Early-Stage Fire Scenes},
+@inproceedings{jin2025smokebench,
+  title={Smokebench: A real-world dataset for surveillance image desmoking in early-stage fire scenes},
   author={Jin, Wenzhuo and Yang, Qianfeng and Wu, Xianhao and Chen, Hongming and Li, Pengpeng and Chen, Xiang},
-  journal={arXiv preprint arXiv:2509.12701},
+  booktitle={Proceedings of the 33rd ACM International Conference on Multimedia},
+  pages={12722--12728},
   year={2025}
 }
 ```

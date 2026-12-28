@@ -80,7 +80,15 @@ We provide evaluation code ([Python Code](https://github.com/ncfjd/SmokeBench/bl
 ---
 ### 📄 Dataset Usage
 
-The SmokeBench dataset is publicly available for non-commercial research purposes only. Redistribution of the dataset is not permitted without prior permission from the authors. Representative images may be used in academic publications with appropriate attribution. If you use SmokeBench in your research, please cite our paper.
+The SmokeBench dataset is publicly available for non-commercial research and educational purposes, including academic research, student projects, and non-commercial student competitions.
+
+The dataset may be used for model training, evaluation, and benchmarking, provided that such use is non-commercial.
+
+Redistribution of the dataset, in whole or in part, is not permitted without prior permission from the authors.
+
+Representative images from the dataset may be used in academic publications, research reports, presentations, and demonstration videos, provided that appropriate attribution is given.
+
+If you use SmokeBench in your research, please cite our paper.
 
 
 ---
